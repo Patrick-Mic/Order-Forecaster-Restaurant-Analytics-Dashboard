@@ -43,3 +43,16 @@ The report consists of ten pages:
 
 ## Repository Contents
 
+```text
+Order-Forecaster-Restaurant-Analytics-Dashboard/
+│
+├── portfolio/
+│   └── order_forecaster_dashboard.pdf
+│
+├── .gitignore
+└── README.md
+```
+
+## Purpose
+
+This project was developed as a portfolio project to demonstrate practical data analytics and business intelligence skills, from data preparation and modelling to analytical reporting and visualisation.
