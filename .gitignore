@@ -1,0 +1,10 @@
+# Exclude original Power BI development project
+order_forecaster.Report/
+order_forecaster.SemanticModel/
+order_forecaster.pbip
+
+# Exclude original Power BI binary files
+*.pbix
+
+# Exclude local Power BI settings and cache
+**/.pbi/
